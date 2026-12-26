@@ -175,7 +175,7 @@ for(let i=0;i<16;i++){
  ["V","Which cannot be formed from EDUCATION?","ZINC","COIN;DATE;TONE","Z is missing."],
  ["V","Which cannot be formed from INFORMATION?","FORMAL","TRAIN;RAIN;MAIN","L is missing."],
  ["V","Which cannot be formed from GOVERNMENT?","ZONE","TONE;MOVE;VOTE","Z is missing."],
- ["V","Which cannot be formed from HOSPITAL?","SHIPY","TAIL;SHIP;POST","Y is missing."],
+ ["V","Which cannot be formed from HOSPITAL?","STYLE","TAIL;SHIP;POST","Y and E are missing."],
  ["B","P is Q's mother, Q is R's father. What is P to R?","Grandmother","Sister;Aunt;Mother","Mother of father."],
  ["B","M is N's brother; N is O's mother. M is O's what?","Uncle","Father;Brother;Grandfather","Mother's brother."],
  ["Y","All pens are tools. Some tools are red. I: All pens are tools. II: All pens are red.","Only I","Only II;Both;Neither","II cannot be inferred."],
